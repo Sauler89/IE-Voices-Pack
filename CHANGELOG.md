@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1 (2026-12-20)
+
+- Open the README inside `IE-Voices-Pack` from WeiDU, so the installer no longer depends on a README in the game directory.
+- Include the changelog, credits and third-party notices alongside the README in the mod folder.
+- Refresh the repository SHA-256 manifest for the updated files.
+- All 205 voice sets, nine components and custom portraits are unchanged.
+
 ## 1.0
 
 - IE-Voices-Pack 1.0: 205 English player voice sets.

@@ -1,6 +1,6 @@
 # IE-Voices-Pack
 
-**Version 1.0** — 205 player voice sets in one WeiDU installer.
+**Version 1.0.1** — 205 player voice sets in one WeiDU installer.
 
 ## Contents
 
@@ -57,7 +57,7 @@ For Steam/GOG Siege of Dragonspear, run [DlcMerger](https://github.com/Argent77/
 2. Run `setup-IE-Voices-Pack.exe` and select the desired packs. The last component, **Custom voice packs and included portraits**, lets you install all 17 custom packs or answer yes/no for each pack. Its portraits follow your choices.
 3. Choose a voice during character creation or customization.
 
-The installer and voices are in English. Uninstall an earlier version of this compilation before installing v1.0. Do not install the same voices from their original packs as well.
+The installer and voices are in English. Uninstall an earlier version of this compilation before installing v1.0.1. Do not install the same voices from their original packs as well.
 
 Custom portraits include paired 24-bit BMP resources for the vanilla EE interface and Infinity UI++, with a standard-portrait fallback for the optional full-body inventory view. If you use Infinity UI++, install the custom component after the UI mod; reinstall that component if you replace the UI later.
 
